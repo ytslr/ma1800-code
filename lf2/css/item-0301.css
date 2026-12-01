@@ -1,0 +1,11 @@
+
+/* resize reveal */
+.box {
+  visibility: hidden;
+}
+
+@media (max-width: 1050px) {
+  .box {
+    visibility: visible;
+  }
+}

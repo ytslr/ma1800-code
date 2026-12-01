@@ -1,0 +1,10 @@
+
+/* select reveal */
+.hidden {
+  color: white;
+}
+
+.hidden::selection {
+  background: black;
+  color: white;
+}
