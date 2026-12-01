@@ -1,0 +1,9 @@
+
+/* hover reveal */
+.hold {
+  color: white;
+}
+
+.hold:hover {
+  color: black;
+}
