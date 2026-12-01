@@ -1,0 +1,39 @@
+body {
+
+    font-family: sans-serif;
+
+}
+
+main {
+
+    width: 340px;
+    height: 580px;
+    margin: 50px auto;
+    position: relative;
+
+}
+
+main img {
+
+    width: 340px;
+    height: 580px;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+}
+
+#iphone {
+
+    background: lightgray;
+    width: 235px;
+    height: 411px;
+    position: relative;
+    overflow: auto;
+    border-radius: 3px;
+    padding: 3px;
+    left: 50px;
+    top: 79px;
+
+}
+

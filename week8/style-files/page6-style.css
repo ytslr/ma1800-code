@@ -1,0 +1,33 @@
+h1{
+
+font-size: 3rem;
+position: sticky;
+border: black;
+
+}
+
+#content {
+
+    width: 900px;
+    margin: 120px;
+    
+}
+
+#flexgallery {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 100px 0;
+
+}
+
+.image {
+
+    width : 290px;
+    margin: 5px;
+}
+
+img{
+    display: block;
+    width: 100%;
+}

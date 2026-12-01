@@ -1,0 +1,137 @@
+a:link {
+
+    color: black;
+    text-decoration: none;
+
+}
+
+a:visited {
+
+    color: black;
+    text-decoration: none;
+
+}
+
+a:hover { 
+
+    color: black;
+    text-decoration: none;
+
+}
+
+a:active {
+
+    color: black;
+    text-decoration: none;
+
+}
+
+
+body {
+
+    background: yellow;
+    margin: 0;
+    padding: 40px;
+
+}
+
+pre {
+
+    font-family: monospace;
+    font-size: 28px;
+    line-height: 1.4;
+    color: black;
+
+    white-space: pre-wrap;
+}
+
+
+#myDIV {
+
+    border: 10px solid red;
+    animation: mymove 5s infinite;
+    animation-delay: 2s;
+    margin-top: 0;
+    font-size: 1em;
+    width: 600px;
+    background: black;
+    color: red;
+
+    -webkit-animation: mymove 5s infinite;
+}
+
+@-webkit-keyframes mymove {
+
+    50% {word-spacing: 17px}
+    50% {letter-spacing: 4px}
+    50% {font-size: 0.5em}
+    50% {color: black}
+
+}
+
+@keyframes mymove {
+
+    50% {word-spacing: 17px}
+    50% {letter-spacing: 4px}
+    50% {font-size: 0.5em}
+    50% {color: black}
+}
+
+video, iframe {
+
+    width: 100%;
+
+}
+
+.video-box {
+
+    width: 600px;
+    margin-bottom: 40px;
+
+    animation: move 2s infinite ease-in-out;
+
+}
+
+@keyframes move {
+
+    0% {transfrom: scale(1)}
+    40% {transfrom: scale(2)}
+    70% {transfrom: scale(0.4)}
+    100% {transfrom: scale(1)}
+
+}
+
+.audio-box {
+
+    width : 200px;
+
+}
+
+audio {
+
+    width: 100%;
+
+}
+
+.audio-box-02 {
+
+    width : 400px;
+
+}
+
+.audio-box-03 {
+
+    width : 150px;
+    border: 3px solid hotpink;
+    border-radius: 130px;
+    background-color: hotpink;
+    animation: audio 1s infinite ease-in-out;
+
+}
+
+@keyframes audio {
+
+    from {transform:rotate(0deg)}
+    to {transform:rotate(360deg)scale(250%)}
+    
+}
