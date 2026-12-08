@@ -135,7 +135,7 @@ Assets
 
         Trojan Room coffee pot https://www.cl.cam.ac.uk/coffee/qsf/coffee.html
 
-        Ōtsuchi wind phone https://en.wikipedia.org/wiki/Wind_phone
+        Otsuchi wind phone https://en.wikipedia.org/wiki/Wind_phone
 
         The Unsent Project https://theunsentproject.com/
 
