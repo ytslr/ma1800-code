@@ -1,23 +1,25 @@
 README
 
-    Project Title: lost & found
+Project Title: lost & found
+    
+https://ytslr.github.io/ma1800-code/202627_MA1800-Web-Art-Project/202627_MA1800-Web-Art-Project/index.html
 
 
-    Description
+Description
 
         lost & found is an imaginary cyberspace where "lost" objects and items connected to human memory and stories are archived. It explores memory, nostalgia, feelings and how they exist in digital spaces. It is structured as interconnected HTML pages, linked through mostly text. Even though the project has a relatively simple and traditional looking aesthetic and styling with CSS with it's black on white text, tables and pop-up style windows, most of it's pages are connected with non-linear narratives. While the main pages look rather raw but simple, the item pages are less structurally organised, but they have a type of organisation of their own.
 
-    My vision
+My vision
 
         What I tried to capture was how memory exists in the human mind and how it exists collectively in society together. The items in lost & found look like pieces that are waiting for their owners to claim them, but most are shared or similar experiences of different people in different times. As it can be seen, it reads [0 CLAIMS APPROVED] on the bottom of the register page, because no person has described an item precisely enough to actually claim it. Every object tells some kind of a story and they are meant to be about humans.
     
-    Inspiration and Aesthethics
+ Inspiration and Aesthethics
 
         I have drew inspiration and referenced from many things. I will list all of them in the end, but IDN by Jodi was the first one of them. On my index page, the main html pages are listed in a way which I later learned was like the directories of Apache servers. Jodi uses this look in one of the links in his project, and I thought it would be a good way to make this site feel natural and raw, right from the beginning. Aesthethics and colorwise, when I was searching about simplistic styles, I came upon System.css. It is actually a CSS library building interfaces that resemble Apple's old System OS. I didn't borrowed any direct code for HTML or CSS, but it has impacted the look I decided to go for. 
 
         Something I later when I was searching if similar projects were done was that Unix's file system check stores files in a lost+found directory and names the file by it's inode number when it can't recover a file's location or name. I also later learned that files without a directory are called orphaned, so when I had to create files that aren't directly connected to the main pages, I decided to name that group orphans. 
 
-    Layout and Elements
+Layout and Elements
 
         The actual opener to the site is the notice page. The layout is in a very traditional corporate looking way. There is a brief about the site, and some links through some text. Some are directly to the items but one is to another list, which is a metaphorical list of things that haven't been reported, and a form to report a loss. Then if you enter the register you can access two pages which loop if you try to go forward in pages. There are 19 different items on the register. Some tell a coherent narrative, some are totally unrelated. But there are links from even the slightest connections. 
     
@@ -28,14 +30,14 @@ README
          I initially had more of a larger project in mind or at least a vision that I could't probably do justice with this little experience, so I realised I would have to scale down midway. Which didn't have the best impact of course, but I tried my best with the finished product.
         
 
-    Coding resources
+Coding resources
 
          I used tables, which wasn't something we particularly learned in the workshops, but I found them quite useful. I primarily used W3Schools for lots of stuff.
 
         A thing I did utilising tables is the items directory that can be accessed from the index page, or the items icon on any item's page. There is a over 1000 line list of different items, which I used Mockaroo to do the lines for me using this template: 
          <tr><td>[TXT]</td><td><a href=404.html>{__no}.html</a></td><td>{__modified}</td><td align=right>{__size}</td><td>&nbsp;</td></tr>.
 
-    Assets
+Assets
 
         I both used and edited with photographs and images of my own and of external sources. Wikimedia and freesound are some places I used to search for media.
         
@@ -129,19 +131,19 @@ README
 
     digital culture references i have made inside the project. learnt about most of these while working on the project.
 
-Million Dollar Homepage http://www.milliondollarhomepage.com/
+        Million Dollar Homepage http://www.milliondollarhomepage.com/
 
-Trojan Room coffee pot https://www.cl.cam.ac.uk/coffee/qsf/coffee.html
+        Trojan Room coffee pot https://www.cl.cam.ac.uk/coffee/qsf/coffee.html
 
-Ōtsuchi wind phone https://en.wikipedia.org/wiki/Wind_phone
+        Ōtsuchi wind phone https://en.wikipedia.org/wiki/Wind_phone
 
-The Unsent Project https://theunsentproject.com/
+        The Unsent Project https://theunsentproject.com/
 
-First text message https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message
+        First text message https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message
 
-James Howells hard drive
-https://www.itv.com/news/wales/2025-01-09/bitcoin-miners-bid-to-recover-600m-hard-drive-thrown-out
+        James Howells hard drive
+        https://www.itv.com/news/wales/2025-01-09/bitcoin-miners-bid-to-recover-600m-hard-drive-thrown-out
 
-Google inactive accounts https://blog.google/technology/safety-security/updating-our-inactive-account-policies/
+        Google inactive accounts https://blog.google/technology/safety-security/updating-our-inactive-account-policies/
 
-TealAmp https://jordaneldredge.com/notes/teal-amp
+        TealAmp https://jordaneldredge.com/notes/teal-amp
